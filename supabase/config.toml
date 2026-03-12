@@ -1,0 +1,10 @@
+project_id = "vwmsgisjcgeszjbwawwu"
+
+[functions.send-status-email]
+verify_jwt = false
+
+[functions.send-bulk-email]
+verify_jwt = false
+
+[functions.send-registration-email]
+verify_jwt = false
